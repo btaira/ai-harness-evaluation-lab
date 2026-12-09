@@ -64,6 +64,6 @@ Combined file:
   Filename: 1978_Airstream_Excella_500_Service_Manual.pdf
   Pages: 275
   Bytes: 50059286
-  SHA-256: af0c0952752db10bbcee956ad9ebc81ca449c61000d32ec15a93a23d0c33d23a
+  SHA-256: e90117bf0621b9a3087ec57b056b54fc21dfff2bcf78c1b5148f3532c04cb846
 
 Overall result: PASS
